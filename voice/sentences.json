@@ -1,0 +1,168 @@
+{
+ "full_duration": 68.964917,
+ "sentence_sum_raw": 79.467583,
+ "scale": 0.8678371028347496,
+ "sentences": [
+  {
+   "sentence": "One ship blocked the whole world \u2014 and it took six days, fourteen tugboats, and the Moon to move it.",
+   "start": 0.0,
+   "end": 4.617,
+   "duration": 4.617,
+   "words": 19
+  },
+  {
+   "sentence": "The Suez Canal, Egypt, March twenty-third, twenty twenty-one.",
+   "start": 4.617,
+   "end": 7.538,
+   "duration": 2.92,
+   "words": 8
+  },
+  {
+   "sentence": "The Ever Given was four hundred metres long, longer than four football fields, carrying eighteen thousand containers to the Netherlands.",
+   "start": 7.538,
+   "end": 13.183,
+   "duration": 5.646,
+   "words": 20
+  },
+  {
+   "sentence": "A sandstorm hit, winds over forty knots.",
+   "start": 13.183,
+   "end": 15.461,
+   "duration": 2.277,
+   "words": 7
+  },
+  {
+   "sentence": "The containers stacked high on deck caught the wind like a sail.",
+   "start": 15.461,
+   "end": 18.304,
+   "duration": 2.843,
+   "words": 12
+  },
+  {
+   "sentence": "The ship drifted sideways.",
+   "start": 18.304,
+   "end": 19.913,
+   "duration": 1.609,
+   "words": 4
+  },
+  {
+   "sentence": "The bow dug into one bank.",
+   "start": 19.913,
+   "end": 21.727,
+   "duration": 1.815,
+   "words": 6
+  },
+  {
+   "sentence": "The stern swung into the other.",
+   "start": 21.727,
+   "end": 23.439,
+   "duration": 1.712,
+   "words": 6
+  },
+  {
+   "sentence": "The ship was wedged across the canal's only lane.",
+   "start": 23.439,
+   "end": 26.128,
+   "duration": 2.689,
+   "words": 9
+  },
+  {
+   "sentence": "Behind it, ships queued.",
+   "start": 26.128,
+   "end": 27.685,
+   "duration": 1.557,
+   "words": 4
+  },
+  {
+   "sentence": "By day five, three hundred and sixty-nine were waiting.",
+   "start": 27.685,
+   "end": 30.271,
+   "duration": 2.586,
+   "words": 9
+  },
+  {
+   "sentence": "For six days, twelve percent of the world's trade was stuck behind one ship.",
+   "start": 30.271,
+   "end": 33.86,
+   "duration": 3.589,
+   "words": 14
+  },
+  {
+   "sentence": "Luckily, nobody was hurt, and the ship did not break in half.",
+   "start": 33.86,
+   "end": 36.831,
+   "duration": 2.972,
+   "words": 12
+  },
+  {
+   "sentence": "Unluckily, goods worth nine-point-six billion dollars a day were tied up, and some ships sailed around Africa instead.",
+   "start": 36.831,
+   "end": 42.246,
+   "duration": 5.414,
+   "words": 18
+  },
+  {
+   "sentence": "The problem was the bank effect.",
+   "start": 42.246,
+   "end": 44.138,
+   "duration": 1.892,
+   "words": 6
+  },
+  {
+   "sentence": "When a big ship sails close to a bank, the water between ship and bank gets squeezed, and the pressure drops.",
+   "start": 44.138,
+   "end": 48.986,
+   "duration": 4.849,
+   "words": 21
+  },
+  {
+   "sentence": "The stern is pulled toward the bank.",
+   "start": 48.986,
+   "end": 50.904,
+   "duration": 1.917,
+   "words": 7
+  },
+  {
+   "sentence": "It is like walking too close to the edge of a swimming pool \u2014 the water pulls you in.",
+   "start": 50.904,
+   "end": 54.724,
+   "duration": 3.82,
+   "words": 18
+  },
+  {
+   "sentence": "After that, the canal was widened.",
+   "start": 54.724,
+   "end": 56.538,
+   "duration": 1.815,
+   "words": 6
+  },
+  {
+   "sentence": "One narrow stretch can stop the whole world.",
+   "start": 56.538,
+   "end": 58.79,
+   "duration": 2.252,
+   "words": 8
+  },
+  {
+   "sentence": "The ship was freed on March twenty-ninth, with the help of a high spring tide \u2014 the Moon pulling the water a little higher.",
+   "start": 58.79,
+   "end": 63.51,
+   "duration": 4.72,
+   "words": 23
+  },
+  {
+   "sentence": "One small digger beside it became famous around the world.",
+   "start": 63.51,
+   "end": 66.405,
+   "duration": 2.894,
+   "words": 10
+  },
+  {
+   "sentence": "And the Ever Given sailed on, three months late.",
+   "start": 66.405,
+   "end": 68.965,
+   "duration": 2.56,
+   "words": 9
+  }
+ ]
+}

@@ -1,0 +1,1282 @@
+[
+ {
+  "word": "One",
+  "start": 0.0,
+  "end": 0.157
+ },
+ {
+  "word": "ship",
+  "start": 0.197,
+  "end": 0.394
+ },
+ {
+  "word": "blocked",
+  "start": 0.434,
+  "end": 0.749
+ },
+ {
+  "word": "the",
+  "start": 0.789,
+  "end": 0.947
+ },
+ {
+  "word": "whole",
+  "start": 0.987,
+  "end": 1.223
+ },
+ {
+  "word": "world",
+  "start": 1.263,
+  "end": 1.499
+ },
+ {
+  "word": "and",
+  "start": 1.539,
+  "end": 1.697
+ },
+ {
+  "word": "it",
+  "start": 1.737,
+  "end": 1.855
+ },
+ {
+  "word": "took",
+  "start": 1.895,
+  "end": 2.092
+ },
+ {
+  "word": "six",
+  "start": 2.132,
+  "end": 2.289
+ },
+ {
+  "word": "days,",
+  "start": 2.329,
+  "end": 2.565
+ },
+ {
+  "word": "fourteen",
+  "start": 2.605,
+  "end": 2.959
+ },
+ {
+  "word": "tugboats,",
+  "start": 2.999,
+  "end": 3.393
+ },
+ {
+  "word": "and",
+  "start": 3.433,
+  "end": 3.591
+ },
+ {
+  "word": "the",
+  "start": 3.631,
+  "end": 3.788
+ },
+ {
+  "word": "Moon",
+  "start": 3.828,
+  "end": 4.025
+ },
+ {
+  "word": "to",
+  "start": 4.065,
+  "end": 4.183
+ },
+ {
+  "word": "move",
+  "start": 4.223,
+  "end": 4.42
+ },
+ {
+  "word": "it.",
+  "start": 4.46,
+  "end": 4.617
+ },
+ {
+  "word": "The",
+  "start": 4.617,
+  "end": 4.788
+ },
+ {
+  "word": "Suez",
+  "start": 4.828,
+  "end": 5.041
+ },
+ {
+  "word": "Canal,",
+  "start": 5.081,
+  "end": 5.379
+ },
+ {
+  "word": "Egypt,",
+  "start": 5.419,
+  "end": 5.717
+ },
+ {
+  "word": "March",
+  "start": 5.757,
+  "end": 6.012
+ },
+ {
+  "word": "twenty-third,",
+  "start": 6.052,
+  "end": 6.648
+ },
+ {
+  "word": "twenty",
+  "start": 6.688,
+  "end": 6.987
+ },
+ {
+  "word": "twenty-one.",
+  "start": 7.027,
+  "end": 7.538
+ },
+ {
+  "word": "The",
+  "start": 7.538,
+  "end": 7.68
+ },
+ {
+  "word": "Ever",
+  "start": 7.72,
+  "end": 7.898
+ },
+ {
+  "word": "Given",
+  "start": 7.938,
+  "end": 8.152
+ },
+ {
+  "word": "was",
+  "start": 8.192,
+  "end": 8.335
+ },
+ {
+  "word": "four",
+  "start": 8.375,
+  "end": 8.553
+ },
+ {
+  "word": "hundred",
+  "start": 8.593,
+  "end": 8.879
+ },
+ {
+  "word": "metres",
+  "start": 8.919,
+  "end": 9.168
+ },
+ {
+  "word": "long,",
+  "start": 9.208,
+  "end": 9.422
+ },
+ {
+  "word": "longer",
+  "start": 9.462,
+  "end": 9.712
+ },
+ {
+  "word": "than",
+  "start": 9.752,
+  "end": 9.93
+ },
+ {
+  "word": "four",
+  "start": 9.97,
+  "end": 10.149
+ },
+ {
+  "word": "football",
+  "start": 10.189,
+  "end": 10.51
+ },
+ {
+  "word": "fields,",
+  "start": 10.55,
+  "end": 10.835
+ },
+ {
+  "word": "carrying",
+  "start": 10.875,
+  "end": 11.196
+ },
+ {
+  "word": "eighteen",
+  "start": 11.236,
+  "end": 11.557
+ },
+ {
+  "word": "thousand",
+  "start": 11.597,
+  "end": 11.918
+ },
+ {
+  "word": "containers",
+  "start": 11.958,
+  "end": 12.35
+ },
+ {
+  "word": "to",
+  "start": 12.39,
+  "end": 12.497
+ },
+ {
+  "word": "the",
+  "start": 12.537,
+  "end": 12.68
+ },
+ {
+  "word": "Netherlands.",
+  "start": 12.72,
+  "end": 13.183
+ },
+ {
+  "word": "A",
+  "start": 13.183,
+  "end": 13.283
+ },
+ {
+  "word": "sandstorm",
+  "start": 13.323,
+  "end": 13.82
+ },
+ {
+  "word": "hit,",
+  "start": 13.86,
+  "end": 14.108
+ },
+ {
+  "word": "winds",
+  "start": 14.148,
+  "end": 14.446
+ },
+ {
+  "word": "over",
+  "start": 14.486,
+  "end": 14.735
+ },
+ {
+  "word": "forty",
+  "start": 14.775,
+  "end": 15.073
+ },
+ {
+  "word": "knots.",
+  "start": 15.113,
+  "end": 15.461
+ },
+ {
+  "word": "The",
+  "start": 15.461,
+  "end": 15.609
+ },
+ {
+  "word": "containers",
+  "start": 15.649,
+  "end": 16.055
+ },
+ {
+  "word": "stacked",
+  "start": 16.095,
+  "end": 16.391
+ },
+ {
+  "word": "high",
+  "start": 16.431,
+  "end": 16.616
+ },
+ {
+  "word": "on",
+  "start": 16.656,
+  "end": 16.767
+ },
+ {
+  "word": "deck",
+  "start": 16.807,
+  "end": 16.992
+ },
+ {
+  "word": "caught",
+  "start": 17.032,
+  "end": 17.29
+ },
+ {
+  "word": "the",
+  "start": 17.33,
+  "end": 17.478
+ },
+ {
+  "word": "wind",
+  "start": 17.518,
+  "end": 17.703
+ },
+ {
+  "word": "like",
+  "start": 17.743,
+  "end": 17.928
+ },
+ {
+  "word": "a",
+  "start": 17.968,
+  "end": 18.042
+ },
+ {
+  "word": "sail.",
+  "start": 18.082,
+  "end": 18.304
+ },
+ {
+  "word": "The",
+  "start": 18.304,
+  "end": 18.524
+ },
+ {
+  "word": "ship",
+  "start": 18.564,
+  "end": 18.84
+ },
+ {
+  "word": "drifted",
+  "start": 18.88,
+  "end": 19.321
+ },
+ {
+  "word": "sideways.",
+  "start": 19.361,
+  "end": 19.913
+ },
+ {
+  "word": "The",
+  "start": 19.913,
+  "end": 20.152
+ },
+ {
+  "word": "bow",
+  "start": 20.192,
+  "end": 20.431
+ },
+ {
+  "word": "dug",
+  "start": 20.471,
+  "end": 20.71
+ },
+ {
+  "word": "into",
+  "start": 20.75,
+  "end": 21.049
+ },
+ {
+  "word": "one",
+  "start": 21.089,
+  "end": 21.328
+ },
+ {
+  "word": "bank.",
+  "start": 21.368,
+  "end": 21.727
+ },
+ {
+  "word": "The",
+  "start": 21.727,
+  "end": 21.916
+ },
+ {
+  "word": "stern",
+  "start": 21.956,
+  "end": 22.24
+ },
+ {
+  "word": "swung",
+  "start": 22.28,
+  "end": 22.563
+ },
+ {
+  "word": "into",
+  "start": 22.603,
+  "end": 22.839
+ },
+ {
+  "word": "the",
+  "start": 22.879,
+  "end": 23.068
+ },
+ {
+  "word": "other.",
+  "start": 23.108,
+  "end": 23.439
+ },
+ {
+  "word": "The",
+  "start": 23.439,
+  "end": 23.628
+ },
+ {
+  "word": "ship",
+  "start": 23.668,
+  "end": 23.905
+ },
+ {
+  "word": "was",
+  "start": 23.945,
+  "end": 24.135
+ },
+ {
+  "word": "wedged",
+  "start": 24.175,
+  "end": 24.506
+ },
+ {
+  "word": "across",
+  "start": 24.546,
+  "end": 24.878
+ },
+ {
+  "word": "the",
+  "start": 24.918,
+  "end": 25.108
+ },
+ {
+  "word": "canal's",
+  "start": 25.148,
+  "end": 25.527
+ },
+ {
+  "word": "only",
+  "start": 25.567,
+  "end": 25.803
+ },
+ {
+  "word": "lane.",
+  "start": 25.843,
+  "end": 26.128
+ },
+ {
+  "word": "Behind",
+  "start": 26.128,
+  "end": 26.53
+ },
+ {
+  "word": "it,",
+  "start": 26.57,
+  "end": 26.8
+ },
+ {
+  "word": "ships",
+  "start": 26.84,
+  "end": 27.185
+ },
+ {
+  "word": "queued.",
+  "start": 27.225,
+  "end": 27.685
+ },
+ {
+  "word": "By",
+  "start": 27.685,
+  "end": 27.806
+ },
+ {
+  "word": "day",
+  "start": 27.846,
+  "end": 28.008
+ },
+ {
+  "word": "five,",
+  "start": 28.048,
+  "end": 28.291
+ },
+ {
+  "word": "three",
+  "start": 28.331,
+  "end": 28.574
+ },
+ {
+  "word": "hundred",
+  "start": 28.614,
+  "end": 28.938
+ },
+ {
+  "word": "and",
+  "start": 28.978,
+  "end": 29.139
+ },
+ {
+  "word": "sixty-nine",
+  "start": 29.179,
+  "end": 29.625
+ },
+ {
+  "word": "were",
+  "start": 29.665,
+  "end": 29.867
+ },
+ {
+  "word": "waiting.",
+  "start": 29.907,
+  "end": 30.271
+ },
+ {
+  "word": "For",
+  "start": 30.271,
+  "end": 30.43
+ },
+ {
+  "word": "six",
+  "start": 30.47,
+  "end": 30.63
+ },
+ {
+  "word": "days,",
+  "start": 30.67,
+  "end": 30.909
+ },
+ {
+  "word": "twelve",
+  "start": 30.949,
+  "end": 31.228
+ },
+ {
+  "word": "percent",
+  "start": 31.268,
+  "end": 31.587
+ },
+ {
+  "word": "of",
+  "start": 31.627,
+  "end": 31.746
+ },
+ {
+  "word": "the",
+  "start": 31.786,
+  "end": 31.946
+ },
+ {
+  "word": "world's",
+  "start": 31.986,
+  "end": 32.305
+ },
+ {
+  "word": "trade",
+  "start": 32.345,
+  "end": 32.584
+ },
+ {
+  "word": "was",
+  "start": 32.624,
+  "end": 32.783
+ },
+ {
+  "word": "stuck",
+  "start": 32.823,
+  "end": 33.062
+ },
+ {
+  "word": "behind",
+  "start": 33.102,
+  "end": 33.381
+ },
+ {
+  "word": "one",
+  "start": 33.421,
+  "end": 33.581
+ },
+ {
+  "word": "ship.",
+  "start": 33.621,
+  "end": 33.86
+ },
+ {
+  "word": "Luckily,",
+  "start": 33.86,
+  "end": 34.227
+ },
+ {
+  "word": "nobody",
+  "start": 34.267,
+  "end": 34.553
+ },
+ {
+  "word": "was",
+  "start": 34.593,
+  "end": 34.756
+ },
+ {
+  "word": "hurt,",
+  "start": 34.796,
+  "end": 35.041
+ },
+ {
+  "word": "and",
+  "start": 35.081,
+  "end": 35.245
+ },
+ {
+  "word": "the",
+  "start": 35.285,
+  "end": 35.448
+ },
+ {
+  "word": "ship",
+  "start": 35.488,
+  "end": 35.692
+ },
+ {
+  "word": "did",
+  "start": 35.732,
+  "end": 35.896
+ },
+ {
+  "word": "not",
+  "start": 35.936,
+  "end": 36.099
+ },
+ {
+  "word": "break",
+  "start": 36.139,
+  "end": 36.384
+ },
+ {
+  "word": "in",
+  "start": 36.424,
+  "end": 36.546
+ },
+ {
+  "word": "half.",
+  "start": 36.586,
+  "end": 36.831
+ },
+ {
+  "word": "Unluckily,",
+  "start": 36.831,
+  "end": 37.269
+ },
+ {
+  "word": "goods",
+  "start": 37.309,
+  "end": 37.548
+ },
+ {
+  "word": "worth",
+  "start": 37.588,
+  "end": 37.826
+ },
+ {
+  "word": "nine-point-six",
+  "start": 37.866,
+  "end": 38.463
+ },
+ {
+  "word": "billion",
+  "start": 38.503,
+  "end": 38.822
+ },
+ {
+  "word": "dollars",
+  "start": 38.862,
+  "end": 39.18
+ },
+ {
+  "word": "a",
+  "start": 39.22,
+  "end": 39.299
+ },
+ {
+  "word": "day",
+  "start": 39.339,
+  "end": 39.499
+ },
+ {
+  "word": "were",
+  "start": 39.539,
+  "end": 39.737
+ },
+ {
+  "word": "tied",
+  "start": 39.777,
+  "end": 39.976
+ },
+ {
+  "word": "up,",
+  "start": 40.016,
+  "end": 40.176
+ },
+ {
+  "word": "and",
+  "start": 40.216,
+  "end": 40.375
+ },
+ {
+  "word": "some",
+  "start": 40.415,
+  "end": 40.614
+ },
+ {
+  "word": "ships",
+  "start": 40.654,
+  "end": 40.892
+ },
+ {
+  "word": "sailed",
+  "start": 40.932,
+  "end": 41.211
+ },
+ {
+  "word": "around",
+  "start": 41.251,
+  "end": 41.529
+ },
+ {
+  "word": "Africa",
+  "start": 41.569,
+  "end": 41.848
+ },
+ {
+  "word": "instead.",
+  "start": 41.888,
+  "end": 42.246
+ },
+ {
+  "word": "The",
+  "start": 42.246,
+  "end": 42.451
+ },
+ {
+  "word": "problem",
+  "start": 42.491,
+  "end": 42.901
+ },
+ {
+  "word": "was",
+  "start": 42.941,
+  "end": 43.146
+ },
+ {
+  "word": "the",
+  "start": 43.186,
+  "end": 43.391
+ },
+ {
+  "word": "bank",
+  "start": 43.431,
+  "end": 43.687
+ },
+ {
+  "word": "effect.",
+  "start": 43.727,
+  "end": 44.138
+ },
+ {
+  "word": "When",
+  "start": 44.138,
+  "end": 44.322
+ },
+ {
+  "word": "a",
+  "start": 44.362,
+  "end": 44.435
+ },
+ {
+  "word": "big",
+  "start": 44.475,
+  "end": 44.622
+ },
+ {
+  "word": "ship",
+  "start": 44.662,
+  "end": 44.846
+ },
+ {
+  "word": "sails",
+  "start": 44.886,
+  "end": 45.107
+ },
+ {
+  "word": "close",
+  "start": 45.147,
+  "end": 45.368
+ },
+ {
+  "word": "to",
+  "start": 45.408,
+  "end": 45.519
+ },
+ {
+  "word": "a",
+  "start": 45.559,
+  "end": 45.632
+ },
+ {
+  "word": "bank,",
+  "start": 45.672,
+  "end": 45.893
+ },
+ {
+  "word": "the",
+  "start": 45.933,
+  "end": 46.08
+ },
+ {
+  "word": "water",
+  "start": 46.12,
+  "end": 46.341
+ },
+ {
+  "word": "between",
+  "start": 46.381,
+  "end": 46.675
+ },
+ {
+  "word": "ship",
+  "start": 46.715,
+  "end": 46.9
+ },
+ {
+  "word": "and",
+  "start": 46.94,
+  "end": 47.087
+ },
+ {
+  "word": "bank",
+  "start": 47.127,
+  "end": 47.311
+ },
+ {
+  "word": "gets",
+  "start": 47.351,
+  "end": 47.535
+ },
+ {
+  "word": "squeezed,",
+  "start": 47.575,
+  "end": 47.943
+ },
+ {
+  "word": "and",
+  "start": 47.983,
+  "end": 48.13
+ },
+ {
+  "word": "the",
+  "start": 48.17,
+  "end": 48.317
+ },
+ {
+  "word": "pressure",
+  "start": 48.357,
+  "end": 48.689
+ },
+ {
+  "word": "drops.",
+  "start": 48.729,
+  "end": 48.986
+ },
+ {
+  "word": "The",
+  "start": 48.986,
+  "end": 49.168
+ },
+ {
+  "word": "stern",
+  "start": 49.208,
+  "end": 49.48
+ },
+ {
+  "word": "is",
+  "start": 49.52,
+  "end": 49.656
+ },
+ {
+  "word": "pulled",
+  "start": 49.696,
+  "end": 50.013
+ },
+ {
+  "word": "toward",
+  "start": 50.053,
+  "end": 50.37
+ },
+ {
+  "word": "the",
+  "start": 50.41,
+  "end": 50.592
+ },
+ {
+  "word": "bank.",
+  "start": 50.632,
+  "end": 50.904
+ },
+ {
+  "word": "It",
+  "start": 50.904,
+  "end": 51.016
+ },
+ {
+  "word": "is",
+  "start": 51.056,
+  "end": 51.168
+ },
+ {
+  "word": "like",
+  "start": 51.208,
+  "end": 51.395
+ },
+ {
+  "word": "walking",
+  "start": 51.435,
+  "end": 51.734
+ },
+ {
+  "word": "too",
+  "start": 51.774,
+  "end": 51.923
+ },
+ {
+  "word": "close",
+  "start": 51.963,
+  "end": 52.188
+ },
+ {
+  "word": "to",
+  "start": 52.228,
+  "end": 52.34
+ },
+ {
+  "word": "the",
+  "start": 52.38,
+  "end": 52.529
+ },
+ {
+  "word": "edge",
+  "start": 52.569,
+  "end": 52.756
+ },
+ {
+  "word": "of",
+  "start": 52.796,
+  "end": 52.908
+ },
+ {
+  "word": "a",
+  "start": 52.948,
+  "end": 53.023
+ },
+ {
+  "word": "swimming",
+  "start": 53.063,
+  "end": 53.4
+ },
+ {
+  "word": "pool",
+  "start": 53.44,
+  "end": 53.627
+ },
+ {
+  "word": "the",
+  "start": 53.667,
+  "end": 53.816
+ },
+ {
+  "word": "water",
+  "start": 53.856,
+  "end": 54.08
+ },
+ {
+  "word": "pulls",
+  "start": 54.12,
+  "end": 54.345
+ },
+ {
+  "word": "you",
+  "start": 54.385,
+  "end": 54.534
+ },
+ {
+  "word": "in.",
+  "start": 54.574,
+  "end": 54.724
+ },
+ {
+  "word": "After",
+  "start": 54.724,
+  "end": 55.001
+ },
+ {
+  "word": "that,",
+  "start": 55.041,
+  "end": 55.317
+ },
+ {
+  "word": "the",
+  "start": 55.357,
+  "end": 55.542
+ },
+ {
+  "word": "canal",
+  "start": 55.582,
+  "end": 55.859
+ },
+ {
+  "word": "was",
+  "start": 55.899,
+  "end": 56.083
+ },
+ {
+  "word": "widened.",
+  "start": 56.123,
+  "end": 56.538
+ },
+ {
+  "word": "One",
+  "start": 56.538,
+  "end": 56.714
+ },
+ {
+  "word": "narrow",
+  "start": 56.754,
+  "end": 57.06
+ },
+ {
+  "word": "stretch",
+  "start": 57.1,
+  "end": 57.451
+ },
+ {
+  "word": "can",
+  "start": 57.491,
+  "end": 57.666
+ },
+ {
+  "word": "stop",
+  "start": 57.706,
+  "end": 57.925
+ },
+ {
+  "word": "the",
+  "start": 57.965,
+  "end": 58.14
+ },
+ {
+  "word": "whole",
+  "start": 58.18,
+  "end": 58.443
+ },
+ {
+  "word": "world.",
+  "start": 58.483,
+  "end": 58.79
+ },
+ {
+  "word": "The",
+  "start": 58.79,
+  "end": 58.916
+ },
+ {
+  "word": "ship",
+  "start": 58.956,
+  "end": 59.113
+ },
+ {
+  "word": "was",
+  "start": 59.153,
+  "end": 59.279
+ },
+ {
+  "word": "freed",
+  "start": 59.319,
+  "end": 59.508
+ },
+ {
+  "word": "on",
+  "start": 59.548,
+  "end": 59.643
+ },
+ {
+  "word": "March",
+  "start": 59.683,
+  "end": 59.871
+ },
+ {
+  "word": "twenty-ninth,",
+  "start": 59.911,
+  "end": 60.352
+ },
+ {
+  "word": "with",
+  "start": 60.392,
+  "end": 60.549
+ },
+ {
+  "word": "the",
+  "start": 60.589,
+  "end": 60.715
+ },
+ {
+  "word": "help",
+  "start": 60.755,
+  "end": 60.913
+ },
+ {
+  "word": "of",
+  "start": 60.953,
+  "end": 61.047
+ },
+ {
+  "word": "a",
+  "start": 61.087,
+  "end": 61.15
+ },
+ {
+  "word": "high",
+  "start": 61.19,
+  "end": 61.347
+ },
+ {
+  "word": "spring",
+  "start": 61.387,
+  "end": 61.608
+ },
+ {
+  "word": "tide",
+  "start": 61.648,
+  "end": 61.805
+ },
+ {
+  "word": "the",
+  "start": 61.845,
+  "end": 61.971
+ },
+ {
+  "word": "Moon",
+  "start": 62.011,
+  "end": 62.169
+ },
+ {
+  "word": "pulling",
+  "start": 62.209,
+  "end": 62.46
+ },
+ {
+  "word": "the",
+  "start": 62.5,
+  "end": 62.626
+ },
+ {
+  "word": "water",
+  "start": 62.666,
+  "end": 62.855
+ },
+ {
+  "word": "a",
+  "start": 62.895,
+  "end": 62.958
+ },
+ {
+  "word": "little",
+  "start": 62.998,
+  "end": 63.218
+ },
+ {
+  "word": "higher.",
+  "start": 63.258,
+  "end": 63.51
+ },
+ {
+  "word": "One",
+  "start": 63.51,
+  "end": 63.682
+ },
+ {
+  "word": "small",
+  "start": 63.722,
+  "end": 63.98
+ },
+ {
+  "word": "digger",
+  "start": 64.02,
+  "end": 64.32
+ },
+ {
+  "word": "beside",
+  "start": 64.36,
+  "end": 64.661
+ },
+ {
+  "word": "it",
+  "start": 64.701,
+  "end": 64.83
+ },
+ {
+  "word": "became",
+  "start": 64.87,
+  "end": 65.171
+ },
+ {
+  "word": "famous",
+  "start": 65.211,
+  "end": 65.511
+ },
+ {
+  "word": "around",
+  "start": 65.551,
+  "end": 65.852
+ },
+ {
+  "word": "the",
+  "start": 65.892,
+  "end": 66.064
+ },
+ {
+  "word": "world.",
+  "start": 66.104,
+  "end": 66.405
+ },
+ {
+  "word": "And",
+  "start": 66.405,
+  "end": 66.588
+ },
+ {
+  "word": "the",
+  "start": 66.628,
+  "end": 66.81
+ },
+ {
+  "word": "Ever",
+  "start": 66.85,
+  "end": 67.079
+ },
+ {
+  "word": "Given",
+  "start": 67.119,
+  "end": 67.393
+ },
+ {
+  "word": "sailed",
+  "start": 67.433,
+  "end": 67.753
+ },
+ {
+  "word": "on,",
+  "start": 67.793,
+  "end": 67.976
+ },
+ {
+  "word": "three",
+  "start": 68.016,
+  "end": 68.291
+ },
+ {
+  "word": "months",
+  "start": 68.331,
+  "end": 68.651
+ },
+ {
+  "word": "late.",
+  "start": 68.691,
+  "end": 68.965
+ }
+]

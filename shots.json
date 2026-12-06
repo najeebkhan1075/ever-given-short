@@ -1,0 +1,84 @@
+{
+ "duration_s": 68.965,
+ "flash": [
+  139,
+  142
+ ],
+ "fps": 30,
+ "note": "Boundaries timed 2026-12-06 to voice/words.json sentence starts. Shot 1 hook, 2 setting, 3 sandstorm/sail/drift, 4 bow/stern wedge, 5 queue+snap, 6 deadpan, 7 bank effect, 8 pool analogy, 9 consequence, 10 callback.",
+ "shots": [
+  {
+   "a": 0,
+   "b": 139,
+   "id": 1
+  },
+  {
+   "a": 139,
+   "b": 395,
+   "id": 2
+  },
+  {
+   "a": 395,
+   "b": 597,
+   "id": 3
+  },
+  {
+   "a": 597,
+   "b": 784,
+   "id": 4
+  },
+  {
+   "a": 784,
+   "b": 1016,
+   "id": 5
+  },
+  {
+   "a": 1016,
+   "b": 1267,
+   "id": 6
+  },
+  {
+   "a": 1267,
+   "b": 1527,
+   "id": 7
+  },
+  {
+   "a": 1527,
+   "b": 1642,
+   "id": 8
+  },
+  {
+   "a": 1642,
+   "b": 1764,
+   "id": 9
+  },
+  {
+   "a": 1764,
+   "b": 2069,
+   "id": 10
+  }
+ ],
+ "total_frames": 2069,
+ "xfade": [
+  [
+   135,
+   143
+  ],
+  [
+   1013,
+   1019
+  ],
+  [
+   1523,
+   1531
+  ],
+  [
+   1638,
+   1646
+  ],
+  [
+   1760,
+   1768
+  ]
+ ]
+}
